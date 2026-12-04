@@ -53,6 +53,7 @@ fi
 
 if [[ "$install_spicetify" =~ ^[Yy]$ ]]; then
     brew install spicetify
+    brew install spotify_player
 fi
 
 if [[ "$install_blackhole" =~ ^[Yy]$ ]]; then

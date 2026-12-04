@@ -157,4 +157,6 @@ if ! pgrep -f borders >/dev/null; then
     nohup borders >/dev/null 2>&1 &
 fi
 
+nohup sh ~/.config/spicetify/connect_spotify_player.sh >/dev/null 2>&1 & disown
+
 export PATH=$PATH:/$HOME/.spicetify
